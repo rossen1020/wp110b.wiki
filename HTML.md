@@ -641,9 +641,11 @@ id 樣式名稱是區分大小寫且必須至少包含一個字符，不能以�
 #### class和id之間的區別：
 
 １．class可以被多個 元素使用<br>
-２．id 只能被頁面中的一個元素使用
+２．id 只能被頁面中的一個元素使用<br>
+3.CSS在配色上常用class不太會用id, 因為id是用在特定的元件<br>
 
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_id_class
+
 
 ＊＊＊＊＊＊
 #### iframe 
@@ -760,8 +762,11 @@ ex:<br>
 表單處理程序是用於處理輸入數據的服務器頁面<br>
 會在表單的action 屬性中指定:  `<form action="--位置--">`
 
+css表單要設置中間, 要先將寬長設成100%, 然後在設置中間(不是100趴就沒用)
 
-
+縮排可用text-indent
+letter-spacing可控制單字之間的空隙
+用字體要注意每個軟體是否支援, 否則字體在不同軟體間顯示會不一致
 
 
 
