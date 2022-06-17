@@ -31,6 +31,37 @@ JavaScript通常依賴於執行時環境（例如[瀏覽器](https://zh.wikipedi
 
 <hr>
 
+### 上課聽過的內容:
+
+js一般的變數有var 和 let <br>
+var 任何都可以宣告<br>
+很多跟c一樣<br>
+countinue:回到迴圈開頭繼續下一個<br>
+
+#### 函數
+class :<br>
+`class k(n) { `<br>
+`constructor(n) { `<br>
+`this.n
+}`<br>
+`console.log( this.n ); `<br>
+
+function :<br>
+`function k(n) { `<br>
+`this.n= n; }`<br>
+`k.prototype.sayHi = function() { `v
+`console.log( this.n ); }`<br>
+
+#### 物件導向:
+取出索引值:<br>
+> `var 物件={條件1: a, 條件2: b}`<br>
+> `物件.條件1=>a = 物件['條件1']=>a`<br>
+
+
+
+
+<hr>
+
 ### 參考資料:
 > https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Guide/Introduction<br>
 > https://zh.wikipedia.org/zh-tw/JavaScript<br>
