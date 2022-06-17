@@ -15,8 +15,9 @@
 有些像`<br>`這樣沒有內容的元素稱為空元素, 而空元素沒有結束標籤！
 
 ********
-### `<head>`
-位於`<html>標籤和<body>標籤`之間<br>
+### head
+
+`<head>`位於`<html>標籤和<body>標籤`之間<br>
 通常定義文檔標題、字符、樣式、腳本和其他元信息<br>
 可放在`<head>`裡的有：`<title>、<style>、 <meta>、<link>、<script>和<base>`<br>
 
@@ -146,7 +147,7 @@ _top： 在整個窗口中打開文檔<br>
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_link
 
 ********
-####map
+#### map
 
 `<map>`具有可點擊區域的圖像
 
@@ -160,541 +161,604 @@ _top： 在整個窗口中打開文檔<br>
 ＞＞https://www.w3schools.com/html/html_images_imagemap.asp
 
 #### 形狀：
-rect- 定義一個矩形區域
+rect- 定義一個矩形區域<br>
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_map3
-circle- 定義一個圓形區域
+
+circle- 定義一個圓形區域<br>
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_map4
-poly- 定義一個多邊形區域
+
+poly- 定義一個多邊形區域<br>
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_map_croissant
+
 default- 定義整個區域
 
 *******
-背景圖像
+### 背景圖像
 
-在文章背景裡添加圖像：
-	ex：<p style="background-image: url(　'___連結___'　);">
+在文章背景裡添加圖像：<br>
+	`ex：<p style="background-image: url(　'___連結___'　);">`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_background3
 
-在整個頁面背景裡添加圖像：
-	ex：<style>
+在整個頁面背景裡添加圖像：<br>
+	`ex：<style>
 	　　body {
   	　　　background-image: url(　'___連結___'　);
 	　　　}
-	　　</style>
+	　　</style>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_background5
 
-背景重複：
+#### 背景重複：
 如果背景圖像小於頁面，圖像將在水平和垂直方向上重複，直到到達元素的末尾
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_background6
 
-為了避免背景圖像重複出現，要將background-repeat設置為no-repeat：
-	ex：<style>
+為了避免背景圖像重複出現，要將background-repeat設置為no-repeat：<br>
+	`ex：<style>
 	　　body {
   		background-image: url('example_img_girl.jpg');
   		background-repeat: no-repeat;
 	　　}
-	　　</style>
+	　　</style>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_background6_1
 
-背景封面：
-如果希望背景圖片覆蓋整個元素，可以設置background-size: cover：
-	ex：<style>
+#### 背景封面：
+如果希望背景圖片覆蓋整個元素，可以設置background-size: cover：<br>
+	`ex：<style>
 	　　body {
   		background-image: url('___圖片網址___');
  		background-repeat: no-repeat;
   		background-attachment: fixed;
   		background-size: cover;
 	　　}
-	　　</style>
+	　　</style>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_background7
 
-背景拉伸：
-如果您希望背景圖像拉伸以適合整個頁面，可以設置background-size: 100% 100%
-	ex：<style>
+#### 背景拉伸：
+如果您希望背景圖像拉伸以適合整個頁面，可以設置background-size: 100% 100%<br>
+	`ex：<style>
 	　　body {
  		 background-image: url('___圖片網址___');
   		background-repeat: no-repeat;
   		background-attachment: fixed;
   		background-size: 100% 100%;
 	　　}
-	　　</style>
+	　　</style>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_background8
 
 *******
+### picture-source
 
-<picture>可包含一個或多個元素，ex : <source>，<img>
+`<picture>`可包含一個或多個元素，ex : `<source>，<img>`
+
 ＞＞https://www.w3schools.com/html/html_images_picture.asp
 
-<source>可引用不同的圖像，利用　media　為不同的屏幕尺寸顯示不同的圖像：
-	ex：<source media="(min-width:__大小__px )" 　srcset="___圖片網址___">
+`<source>`可引用不同的圖像，利用　media　為不同的屏幕尺寸顯示不同的圖像：<br>
+	`ex：<source media="(min-width:__大小__px )" 　srcset="___圖片網址___">`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_picture1
 
-<source>具直接讀取第一個元素的特性，如果在相同規定下會只讀取第一個圖片並忽略下行任何<source>
+`<source>`具直接讀取第一個元素的特性，如果在相同規定下會只讀取第一個圖片並忽略下行任何`<source>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_picture_format
 
 *******
+### style
 
-style 用於向元素添加樣式, 可改變顏色、字體、大小...
-	ex: <p style="___要改變的___ ; "
+style 用於向元素添加樣式, 可改變顏色、字體、大小...<br>
+	`ex: <p style="___要改變的___ ; "`<br>
+<br>
+１．width：寬度；height：高度<br>
+	`ex: <img src="___圖片網址___"  alt="___ 圖片文字___"　
+	　　style="width:__大小__px;height:__大小__px;">`
 
-１．width：寬度；height：高度
-	ex: <img src="___圖片網址___"  alt="___ 圖片文字___"　
-	　　style="width:__大小__px;height:__大小__px;">
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_size
 
-color : 改變文字顏色；
-background-color：改變背景顏色；
-寫在<html>裡，會改變整個頁面背景，寫在＜h1>或<p>裡，將會改變文字條顏色
-font-size：改變大小；
-font-family：改變字體
-text-align：文字對齊方式
+color : 改變文字顏色；<br>
+background-color：改變背景顏色；<br>
+寫在`<html>`裡，會改變整個頁面背景，寫在`＜h1>或<p>`裡，將會改變文字條顏色<br>
+font-size：改變大小；<br>
+font-family：改變字體<br>
+text-align：文字對齊方式<br>
+
 ＞＞https://www.w3schools.com/html/html_styles.asp
 
 ********
 
-格式化元素
+### 格式化元素
+
 ＞＞https://www.w3schools.com/html/html_formatting.asp
 
-<b>：粗體文字
-<strong>：重要文字
-<i>：斜體文字
-<em>：強調文字
-<mark>：標記文本
-<small>：較小的文字
-<del>：刪除的文字
-<ins>：插入文本
-<sub>：下標文本
-<sup>：上標文字
+`<b>`：粗體文字<br>
+`<strong>`：重要文字<br>
+`<i>`：斜體文字<br>
+`<em>`：強調文字<br>
+`<mark>`：標記文本<br>
+`<small>`：較小的文字<br>
+`<del>`：刪除的文字<br>
+`<ins>`：插入文本<br>
+`<sub>`：下標文本<br>
+`<sup>`：上標文字<br>
 
 *********
 
-語言 lang 加在<hmtl>裡 , 表示網頁的語言, 能幫助搜索引擎和瀏覽器
-	ex: <html lang="en">
-還能指定國家
-	ex : <html lang="en-US">
+語言 lang 加在`<hmtl>`裡 , 表示網頁的語言, 能幫助搜索引擎和瀏覽器<br>
+	`ex: <html lang="en">`<br>
+還能指定國家<br>
+	`ex : <html lang="en-US">`
+
 ＞＞https://www.w3schools.com/html/html_attributes.asp
 
 ********
-<title>定義文檔的標題。
-標題必須是純文本的，會顯示在瀏覽器的標題欄或頁面的選項中。
+### title
 
-title 顯示文字標題的另外說明
-當說明文字本身包含雙引號時，則需要使用單引號來區分
-	ex : <p title="___說明文字___">___文字___</p>
-      	　　<p title='___說" 明 "文字___'>___文字___</p>
+`<title>`定義文檔的標題。<br>
+標題必須是純文本的，會顯示在瀏覽器的標題欄或頁面的選項中。<br>
+
+title 顯示文字標題的另外說明<br>
+當說明文字本身包含雙引號時，則需要使用單引號來區分<br>
+	`ex : <p title="___說明文字___">___文字___</p>
+      	　　<p title='___說" 明 "文字___'>___文字___</p>`
+
 ＞＞https://www.w3schools.com/html/html_attributes.asp
-也可使用在連結
-ex：<a href="___連結___"　title="___說明文字___">___文字___</a>
+
+也可使用在連結<br>
+`ex：<a href="___連結___"　title="___說明文字___">___文字___</a>`
 
 ********
+### 註解
 
-註解可用<!--文字-->來標示
+註解可用`<!--文字-->`來標示<br>
 只顯示在編碼程式裡，用來給工程師看的
+
 ＞＞https://www.w3schools.com/html/html_comments.asp
 
 ********
-顏色：
+### 顏色：
+
 ＞＞https://www.w3schools.com/html/html_colors.asp
 
-HTML 支持140 種標準顏色名稱
-	ex : red, blue ...等文字名稱
-另外，
-描述顏色常用的有3種：
-１．RGB，光的三原色 
-	 ex : rgb (255, 255, 255)為白色，rgb (０, ０, ０)為黑色
+HTML 支持140 種標準顏色名稱<br>
+	ex : red, blue ...等文字名稱<br>
+另外，<br>
+描述顏色常用的有3種：<br>
+１．RGB，光的三原色 <br>
+	 `ex : rgb (255, 255, 255)為白色，rgb (０, ０, ０)為黑色`
+
 ＞＞https://www.w3schools.com/html/html_colors_rgb.asp
 
-２．#十六進制，每兩碼代表一顏色 
-	 ex：#ffffff 為白色，＃000000為黑色
+２．#十六進制，每兩碼代表一顏色 <br>
+	` ex：#ffffff 為白色，＃000000為黑色`
+
 ＞＞https://www.w3schools.com/html/html_colors_hex.asp
 
-３．hsl (色調, 飽和度, 亮度 )
-	色調從0 到 360 的度數。0 是紅色，120 是綠色，240 是藍色；
-	飽和度是一個百分比值，0% 表示灰色陰影，100% 表示全色；
-	亮度也是一個百分比值，0% 為黑色，100% 為白色。	
-	ex : hsl (無論多少, 100%, 100%)為白色，hsl (無論多少, ０%, 0%)為黑色
+３．hsl (色調, 飽和度, 亮度 )<br>
+	色調從0 到 360 的度數。0 是紅色，120 是綠色，240 是藍色；<br>
+	飽和度是一個百分比值，0% 表示灰色陰影，100% 表示全色；<br>
+	亮度也是一個百分比值，0% 為黑色，100% 為白色。	<br>
+	`ex : hsl (無論多少, 100%, 100%)為白色，hsl (無論多少, ０%, 0%)為黑色`
+
 ＞＞https://www.w3schools.com/html/html_colors_hsl.asp
 
-rgba(　)：可指定顏色的透明度
+rgba(　)：可指定顏色的透明度<br>
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_zebra_combine
 
 *******
 
-書籤：
+### 書籤：
+
 ＞＞https://www.w3schools.com/html/html_links_bookmarks.asp
 
-先使用　id　創建書籤
-	ex：<h2　 id=" C_篇章數_ ">__篇章名__</h2>
-然後，在同一頁面中添加一個指向書籤的鏈接，如果網址有＃符號，代表要連接到書籤
-	ex：<a 　href=" #C_篇章數_">__要跳到的篇章名__</a>
-還可以在另一個頁面上添加指向書籤的鏈接
-	ex：<a　 href="___網址___#C_篇章數_">__要跳到的篇章名__</a>
+先使用　id　創建書籤<br>
+	`ex：<h2　 id=" C_篇章數_ ">__篇章名__</h2>`<br>
+然後，在同一頁面中添加一個指向書籤的鏈接，如果網址有＃符號，代表要連接到書籤<br>
+	`ex：<a 　href=" #C_篇章數_">__要跳到的篇章名__</a>`<br>
+還可以在另一個頁面上添加指向書籤的鏈接<br>
+	`ex：<a　 href="___網址___#C_篇章數_">__要跳到的篇章名__</a>`
 
 *******
 
-網站圖標
+### 網站圖標
+
 ＞＞https://www.w3schools.com/html/html_favicon.asp
 
-選擇.ico的圖片，並保存到網絡服務器的根目錄
-在<title>元素之後，加入<link>
-	ex：<head>
+選擇.ico的圖片，並保存到網絡服務器的根目錄<br>
+在`<title>`元素之後，加入`<link>`<br>
+	`ex：<head>
   	　　<title>___網站名___</title>
   	　　<link rel=＂icon＂　type="image/x-icon"　href="___根目錄位置___">
-	　　</head>
+	　　</head>`
 
 *******
 
-<table>表格
+### table表格
 
-<td>：為內容欄（格子裡的內容），可以包含各種元素
-	ex：<td>___內容___</td>
-<th>：為標題欄（格子裡的標題），有比<td>較粗的字體，更能凸顯主題，用法跟<td>一樣
-＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_th
+`<td>`：為內容欄（格子裡的內容），可以包含各種元素<br>
+	`ex：<td>___內容___</td>`<br>
+`<th>`：為標題欄（格子裡的標題），有比`<td>`較粗的字體，更能凸顯主題，用法跟`<td>`一樣<br>
+
+＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_th<br>
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_th_vertical
 
-<tr> ：代表表格行，可任意行數，但要確保每個行數相同
-	ex：<tr>
-    	　　　<td>___內容___</td>
-    	　　　<td>___內容___</td>
-		　．．．
-  	　　</tr>
+`<tr>` ：代表表格行，可任意行數，但要確保每個行數相同<br>
+	`ex：<tr>`<br>
+    	　　　`<td>___內容___</td>`<br>
+    	　　　`<td>___內容___</td>`<br>
+		　`．．．`<br>
+  	　　`</tr>`
 
-<table style="width:__大小__%">：能調整表格寬度
+`<table style="width:__大小__%">`：能調整表格寬度
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_width
 
-__大小__px solid black：能調整線的粗細
+__大小__px solid black：能調整線的粗細<br>
 
-padding：能調整表格長度
+padding：能調整表格長度<br>
 
-border-radius: __大小__px;　能調整表格邊框的弧度
+border-radius: __大小__px;　能調整表格邊框的弧度<br>
 
 *******
+#### 邊框
 
-邊框　table, th, td
+邊框　table, th, td<br>
+
 ＞＞https://www.w3schools.com/html/html_table_borders.asp
 
-table：表格外層邊框
-th, td：每格邊框
+table：表格外層邊框<br>
+th, td：每格邊框<br>
 
-雙邊框：
-table, th, td {
+雙邊框：<br>
+`table, th, td {
 	border：__大小__px solid black；
-　}	
+　}`<br>	
 
-單邊框：
-table, th, td {
+單邊框：<br>
+`table, th, td {
 	border: __大小__px solid black;
 	border-collapse: collapse;
-　}
+　}`<br>
 
-格子設置顏色且邊框為透明：
-table, th, td {
-  	border:__大小__px solid white;
-  	border-collapse: collapse;
-　}
-th, td {
- 	 background-color: __顏色__;
-　}
+格子設置顏色且邊框為透明：<br>
+`table, th, td {`<br>
+  	`border:__大小__px solid white;`<br>
+  	`border-collapse: collapse;
+　}`<br>
+`th, td {`<br>
+ 	` background-color: __顏色__;
+　}`<br>
 
-圓弧邊框
-table, th, td {
-  	border: __大小__px solid black;
-  	border-radius: __大小__px;
-　}
+圓弧邊框<br>
+`table, th, td {`<br>
+  	`border: __大小__px solid black;`<br>
+  	`border-radius: __大小__px;
+　}`
 
 ***********
-每格格子框樣式
+#### 每格格子框樣式
+
 ＞＞https://www.w3schools.com/html/html_table_borders.asp
 
-dotted :　虛線
-dashed ：粗虛線
-solid ：實線
-double ：雙線
-groove：灰線
-ridge：立體
-inset：鑲嵌
-outset ：鑲嵌２
-none：無
-hidden：隱藏
+dotted :　虛線<br>
+dashed ：粗虛線<br>
+solid ：實線<br>
+double ：雙線<br>
+groove：灰線<br>
+ridge：立體<br>
+inset：鑲嵌<br>
+outset ：鑲嵌２<br>
+none：無<br>
+hidden：隱藏<br>
 
-ex：th, td {
+`ex：th, td {
  	 border-style: __邊框樣式__;
-　　　}
+　　　}`
 
 *********
-邊框顏色
+#### 邊框顏色
 
-th, td {
+`th, td {
   	border-color: __顏色__;
-　}
+　}`
 
 *********
-表格設置：
+####表格設置：
 
-單個表格寬度：
-在特定要設置大小的列中，在<th>或<td>添加style="width:__大小__%"
+單個表格寬度：<br>
+在特定要設置大小的列中，在<th>或<td>添加style="width:__大小__%"<br>
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_column_width
 
-單個表格行高：
-在特定要設置大小的行中，在<tr>添加style="height:__大小__px"
+單個表格行高：<br>
+在特定要設置大小的行中，在<tr>添加style="height:__大小__px"<br>
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_row_height
 
-表格標題預定狀態下為粗體並居中，如果要向左靠齊可用：
-th {
+表格標題預定狀態下為粗體並居中，如果要向左靠齊可用：<br>
+`th {
 　text-align: __方向__;
-}
+}`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_th_align
 
-想要跨越兩列或多列的標題可在<th>裡加入colspan
-	ex：<th colspan="__要連在一起的格數__">___文字___</th>
+想要跨越兩列或多列的標題可在<th>裡加入colspan<br>
+	`ex：<th colspan="__要連在一起的格數__">___文字___</th>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_th_colspan
 
-想要跨越兩行或多行的標題可在<th>裡加入rowspan
-	ex：<th rowspan="__要連在一起的格數__">___文字___</th>
+想要跨越兩行或多行的標題可在<th>裡加入rowspan<br>
+	`ex：<th rowspan="__要連在一起的格數__">___文字___</th>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_rowspan2
 
-要添加一個標題作為整個表格的標題的話，需要使用<caption>：
-	ex：<caption>___文字___</caption>
+要添加一個標題作為整個表格的標題的話，需要使用<caption>：<br>
+	`ex：<caption>___文字___</caption>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_tables2
 
-懸停錶
-當鼠標停在格子時會有突出的顏色顯示表格行
-	ex：tr:hover {background-color:  __顏色__;}
+懸停錶<br>
+當鼠標停在格子時會有突出的顏色顯示表格行<br>
+	`ex：tr:hover {background-color:  __顏色__;}`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_hover
 
 *********
-表格樣式
+#### 表格樣式
 
-(odd)：單數格條紋
-(even)：雙數格條紋
+(odd)：單數格條紋<br>
+(even)：雙數格條紋<br>
 
-斑馬條紋
-	ex：th, td {
-	　　　tr:nth-child(even) {
- 	　　　 　background-color: __顏色__;
-	　　　}
-	　　}
+斑馬條紋<br>
+	`ex：th, td {`<br>
+	　　　`tr:nth-child(even) {`<br>
+ 	　　　 　`background-color: __顏色__;
+	　　　}`<br>
+	　　`}`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_zebra
 
-垂直斑馬條紋
-th與td都要設置nth-child()
-	ex：th, td {
-		td:nth-child(even), th:nth-child(even) {
- 		 background-color: __顏色__;
-	　　　}
-	　　}
+垂直斑馬條紋<br>
+th與td都要設置nth-child()<br>
+	`ex：th, td {`<br>
+		`td:nth-child(even), th:nth-child(even) {`<br>
+ 		 `background-color: __顏色__;
+	　　　}`<br>
+	　　`}`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_zebra_vertical
 
-水平分隔線
-border-top：上層分隔線
-border-bottom：下層分隔線
-	ex：tr {
+水平分隔線<br>
+border-top：上層分隔線<br>
+border-bottom：下層分隔線<br>
+	`ex：tr {
   		border-bottom: __大小__px solid #ddd;
-	　　}
+	　　}`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_border_divider2
 
 
 ********
-列表
+### 列表
 
-無序列表：
-以<ul>開頭，列表項以 <li>開頭
-	ex：<ul>
-  		<li>___內容___e</li>
-  		<li>___內容___</li>
-  		　　　．．．
-	　　</ul>
+無序列表：<br>
+以`<ul>`開頭，列表項以 `<li>`開頭<br>
+	`ex：<ul>`<br>
+  		`<li>___內容___e</li>`<br>
+  		`<li>___內容___</li>`<br>
+  		　　　．．．<br>
+	　　`</ul>`
+
 ＞＞https://www.w3schools.com/html/html_lists_unordered.asp
 
-有序列表：
-以<ol>開頭，列表項以<li>開頭
-	ex：<ol>
- 		<li>___內容___</li>
-  		<li>___內容___</li>
-  		　　　．．．
-	　　</ol>
+有序列表：<br>
+以`<ol>`開頭，列表項以`<li>`開頭<br>
+	`ex：<ol>`<br>
+ 		`<li>___內容___</li>`<br>
+  		`<li>___內容___</li>`<br>
+  		　　　．．．<br>
+	　　`</ol>`
+
 ＞＞https://www.w3schools.com/html/html_lists_ordered.asp
 
-說明列表：
-以<dl>開頭，<dt>為要說明物品，<dd>為說明文字
-	ex：<dl>
-  		<dt>___文字___</dt>
-  		<dd>___說明內容___</dd>
- 		<dt>___文字___</dt>
-  		<dd>___說明內容___</dd>
-		　　　．．．
-	　　</dl>
+說明列表：<br>
+以`<dl>`開頭，`<dt>`為要說明物品，`<dd>`為說明文字<br>
+	`ex：<dl>`<br>
+  		`<dt>___文字___</dt>`<br>
+  		`<dd>___說明內容___</dd>`<br>
+ 		`<dt>___文字___</dt>`<br>
+  		`<dd>___說明內容___</dd>`<br>
+		　　　．．．<br>
+	　　`</dl>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_lists_description
 
 ********
+#### 塊級元素
 
-塊級元素：會自動從新行開始
-兩個常用的塊元素是：<p> 和<div>。
-<p>元素定義 HTML 文檔中的段落
-<div>元素定義 HTML 文檔中的一個區域或一個部分
+塊級元素：會自動從新行開始<br>
+兩個常用的塊元素是：`<p> 和<div>。<br>`
+`<p>`元素定義 HTML 文檔中的段落`<br>`
+`<div>`元素定義 HTML 文檔中的一個區域或一個部分
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_div
 
-內聯元素：不會從新行開始，而是會保留在段落裡
-<span>用於標記文本中的一部分文字
-＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_inline_span
-＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_span
+#### 內聯元素
+內聯元素：不會從新行開始，而是會保留在段落裡<br>
+`<span>`用於標記文本中的一部分文字<br>
+
+＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_inline_span<br>
+＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_span<br>
 另外，內聯元素不能包含塊級元素！
 
 ********
-類
+### class類別
 
-class通常用於指定要用的規定樣式
-在<div>裡加入class可只讓那文字區域有樣式
-如果每個<div>都要用同樣的樣式，可用 .___樣式名___來寫好樣式，再用class來指定需要的樣式區域
-	ex：<head>
-	　　<style>
-	　　.___樣式名___{
-		___樣式___；
+class通常用於指定要用的規定樣式<br>
+在`<div＞`裡加入class可只讓那文字區域有樣式<br>
+如果每個`<div>`都要用同樣的樣式，可用 .___樣式名___來寫好樣式，再用class來指定需要的樣式區域<br>
+	`ex：<head>`<br>
+	　　`<style>`<br>
+	　　`.___樣式名___{`<br>
+		`___樣式___；`<br>
 	　　}
-	　　</style>
-	　　</head>
-	　　<body>
-	　　<div class="___樣式名___">
-		___文章內容___
-	　　</div>
-	　　<／body>
+	　　`</style>`<br>
+	　　`</head>`<br>
+	　　`<body>`<br>
+	　 `<div class="___樣式名___">`<br>
+		`___文章內容___`<br>
+	　　`</div>`<br>
+	　　`<／body>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_classes_capitals
 
-只想讓一部份的文句有樣式，可用<span>指定要的文句再用class來指定需要的樣式
-	ex：<span class="___樣式名___">___文字___</span>
+只想讓一部份的文句有樣式，可用`<span>`指定要的文句再用class來指定需要的樣式<br>
+	`ex：<span class="___樣式名___">___文字___</span>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_classes_span
 
-.___樣式名___是可以合併的，假如有.___樣式名１___與.___樣式名２___，
-則class="___樣式名１__　__樣式名２___＂是可以使用的
+.___樣式名___是可以合併的，假如有.___樣式名１___與.___樣式名２___，<br>
+則`class="___樣式名１__　__樣式名２___＂`是可以使用的
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_classes_multiple
 
 ********
-id
+### id
 
-用於指定 HTML 元素
-文檔中不能有多個具有相同 id 的元素，它必須是唯一的
-id 樣式名稱是區分大小寫且必須至少包含一個字符，不能以數字或空格開頭
-	ex：#___樣式名___{
+用於指定 HTML 元素<br>
+文檔中不能有多個具有相同 id 的元素，它必須是唯一的<br>
+id 樣式名稱是區分大小寫且必須至少包含一個字符，不能以數字或空格開頭<br>
+	`ex：#___樣式名___{
 		___樣式___；
-	　　}
-	　　<h1 id="___樣式名___">___文字___</h1>
+	　　}`<br>
+	　　`<h1 id="___樣式名___">___文字___</h1>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_id_css
 
-class和id之間的區別：
+#### class和id之間的區別：
 
-１．class可以被多個 元素使用
+１．class可以被多個 元素使用<br>
 ２．id 只能被頁面中的一個元素使用
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_id_class
 
 ＊＊＊＊＊＊
-iframe 
+#### iframe 
 
-<iframe>為一個內聯框架視窗，用於在當前文檔中嵌入另一個文檔
-最好在 <iframe> 裡包含 <title> 屬性。 屏幕閱讀器使用它來讀取 iframe 的內容。
+`<iframe>`為一個內聯框架視窗，用於在當前文檔中嵌入另一個文檔<br>
+最好在 `<iframe>` 裡包含`<title>` 屬性。 屏幕閱讀器使用它來讀取 iframe 的內容。<br>
 
 可使用height和width或者您可以添加style來指定 iframe 的大小
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_iframe_height_width
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_iframe_height_width_css
 
-在默認情況下，iframe 周圍是有邊框
-可使用　style="border:none;　來消除
+在默認情況下，iframe 周圍是有邊框<br>
+可使用　`style="border:none;`　來消除
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_iframe_frameborder
 
-也可更換邊框顏色粗細：style="border: __大小__px solid  __顏色__;
+也可更換邊框顏色粗細：`style="border: __大小__px solid  __顏色__;`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_iframe_border2
 
 
-要讓iframe視窗當作網址連結的顯示頁，可用target與name
-	ex：<iframe src="___文檔網址___" name="___網站名___" title="___說明___"></iframe>
-	　　<p><a href="___網址連結___" target="___網站名___">___文字___</a></p>
+要讓iframe視窗當作網址連結的顯示頁，可用target與name<br>
+	`ex：<iframe src="___文檔網址___" name="___網站名___" title="___說明___"></iframe>`<br>
+	　　`<p><a href="___網址連結___" target="___網站名___">___文字___</a></p>`
+
 ＞＞https://www.w3schools.com/html/tryit.asp?filename=tryhtml_iframe_target
 
 **************
 
-計算機代碼
+### 計算機代碼
 
 >>https://www.w3schools.com/html/html_computercode_elements.asp
 
-<kbd>: 元素用於定義鍵盤輸入
-ex:
-	<kbd>Ctrl + S</kbd>
-<samp>: 元素用於定義計算機程序的示例輸出
-<code>: 元素用於定義一段計算機代碼
-ex:
-	<code>x = 5;y = 6;z = x + y;</code>
-上述內容都以瀏覽器默認的等寬字體顯示
-且元素不會保留額外的空格和換行符, 可以將元素放在<pre>內
+`<kbd>`: 元素用於定義鍵盤輸入<br>
+`ex:
+	<kbd>Ctrl + S</kbd>`<br>
+`<samp>`: 元素用於定義計算機程序的示例輸出<br>
+`<code>`: 元素用於定義一段計算機代碼<br>
+`ex:
+	<code>x = 5;y = 6;z = x + y;</code>`<br>
+上述內容都以瀏覽器默認的等寬字體顯示<br>
+且元素不會保留額外的空格和換行符, 可以將元素放在`<pre>`內<br>
 
-<var>元素定義於在編程或數學表達式中的變量, 通常以斜體顯示
+`<var>`元素定義於在編程或數學表達式中的變量, 通常以斜體顯示<br>
 
 **************
-語義元素
+###語義元素
+
 清楚地向瀏覽器和開發人員說明它的內容含義
 
 >>https://www.w3schools.com/html/html5_semantic_elements.asp
 
-<section>元素定義為文檔中的一個部分
-內容通常放:
-章節
-介紹
-新聞項目
-聯繫信息
+`<section>`元素定義為文檔中的一個部分<br>
+內容通常放:<br>
+章節<br>
+介紹<br>
+新聞項目<br>
+聯繫信息<br>
 
-<article>元素指定獨立的、自包含的內容。
-內容通常放:
-論壇帖子
-博客文章
-用戶評論
-產品卡片
-報紙文章
+`<article>`元素指定獨立的、自包含的內容。<br>
+內容通常放:<br>
+論壇帖子<br>
+博客文章<br>
+用戶評論<br>
+產品卡片<br>
+報紙文章<br>
 
-<header>元素表示介紹性內容, <header>在一個 HTML 文檔中可包含多個元素
-但是，不能放置在<footer><address>或其他<header>中
-內容通常放:
-一個或多個標題元素 (<h1> - <h6>)
-標誌或圖標
-作者信息
+`<header>`元素表示介紹性內容, `<header>`在一個 HTML 文檔中可包含多個元素<br>
+但是，不能放置在`<footer><address>或其他<header>`中<br>
+內容通常放:<br>
+一個或多個標題元素 (`<h1> - <h6>`)<br>
+標誌或圖標<br>
+作者信息<br>
 
-<footer>元素定義文檔或部分的頁腳
-內容通常放:
-作者信息
-版權信息
-聯繫信息
-網站地圖
-回到頂部鏈接
-相關文件
+`<footer>`元素定義文檔或部分的頁腳<br>
+內容通常放:<br>
+作者信息<br>
+版權信息<br>
+聯繫信息<br>
+網站地圖<br>
+回到頂部鏈接<br>
+相關文件<br>
 
-<nav>元素定義了一組鏈接
+`<nav>`元素定義了一組鏈接
 
 >>https://www.w3schools.com/html/tryit.asp?filename=tryhtml5_nav
 
-<aside>元素定義了除了它所在的內容之外的一些內容（如側邊欄）
+`<aside>`元素定義了除了它所在的內容之外的一些內容（如側邊欄）<br>
 可用Css美化
 
 >>https://www.w3schools.com/html/tryit.asp?filename=tryhtml5_aside2
 
-<figure>為獨立的內容，如插圖、圖表、照片、代碼列表等。
+`<figure>`為獨立的內容，如插圖、圖表、照片、代碼列表等。
 
 ***************
 
-表單
+### 表單
 
-<form>元素用於創建用戶輸入的HTML 表單, 有不同類型如：文字、複選框、單選按鈕、提交按鈕等
-可以包含多個表單元素
+`<form>`元素用於創建用戶輸入的HTML 表單, 有不同類型如：文字、複選框、單選按鈕、提交按鈕等<br>
+可以包含多個表單元素<br>
 
-<input>元素是最常用的表單輸入元素,  輸入類型取決於 "type "屬性
-ex:
-	<input type="text">	           為單行文字輸入
-	<input type="password">為單行數字密碼輸入
-	<input type="radio">        顯示一個單選按鈕（用於選擇多個選項之一）
-	<input type="checkbox">顯示一個複選框（用於選擇多個選項中的零個或多個）
-	<input type="submit">     顯示提交按鈕（用於提交表單）
-	<input type="button">     顯示一個可點擊的按鈕
+`<input>`元素是最常用的表單輸入元素,  輸入類型取決於 "type "屬性<br>
+ex:<br>
+	`<input type="text">`	           為單行文字輸入<br>
+	`<input type="password">`為單行數字密碼輸入<br>
+	`<input type="radio"> `       顯示一個單選按鈕（用於選擇多個選項之一）<br>
+	`<input type="checkbox">`顯示一個複選框（用於選擇多個選項中的零個或多個）<br>
+	`<input type="submit">`     顯示提交按鈕（用於提交表單）<br>
+	`<input type="button">`     顯示一個可點擊的按鈕<br>
 
 
-<input type="submit">定義一個用於將資料提交到"表單處理程序"的按鈕
-表單處理程序是用於處理輸入數據的服務器頁面
-會在表單的action 屬性中指定:  <form action="--位置--">
+`<input type="submit">`定義一個用於將資料提交到"表單處理程序"的按鈕<br>
+表單處理程序是用於處理輸入數據的服務器頁面<br>
+會在表單的action 屬性中指定:  `<form action="--位置--">`
 
 
 
